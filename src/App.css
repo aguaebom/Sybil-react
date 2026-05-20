@@ -1,31 +1,29 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.card{
+  background-color: rgb(22, 22, 23);
+  height: 100vh;
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-itens: center;
+  gap: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.info{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 200px;
+ margin: 30px;
+  padding: 20px;
+  
+  background-color: rgb(228, 200, 128);
+  border-radius: 5px;
+  color:rgb(36, 36, 36);
+  font-family: Arial;
 }
 
-.heart {
-  color: #ff0000;
+.info img{
+  height: 90px;
+  border-radius: 50%;
 }
 
-.small {
-  font-size: 0.75rem;
-}
+
